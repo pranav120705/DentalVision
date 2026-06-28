@@ -1,8 +1,8 @@
-# 🦷 OrthoFinix.AI
+# 🦷 DentalVision 
 
 > **AI-Powered Clinical Smile & Dental X-ray Analysis using Computer Vision and Deep Learning**
 
-OrthoFinix.AI is an AI-powered **Clinical Decision Support System (CDSS)** that assists dentists and orthodontists in analyzing **facial smile photographs** and **dental radiographs (X-rays)**. The application leverages **MediaPipe Face Landmarker** for smile analysis and a **YOLOv8 Instance Segmentation** model for dental pathology detection, producing annotated images, quantitative clinical measurements, AI-assisted recommendations, and professional PDF reports.
+DentalVision is an AI-powered **Clinical Decision Support System (CDSS)** that assists dentists and orthodontists in analyzing **facial smile photographs** and **dental radiographs (X-rays)**. The application leverages **MediaPipe Face Landmarker** for smile analysis and a **YOLOv8 Instance Segmentation** model for dental pathology detection, producing annotated images, quantitative clinical measurements, AI-assisted recommendations, and professional PDF reports.
 
 > **Disclaimer:** This application is intended to assist dental professionals and should not be used as a substitute for professional diagnosis.
 
